@@ -1,0 +1,107 @@
+/* Dashboard Container */
+.kpi-360-admindashboard {
+  padding: 20px;
+  display: flex;
+  /* flex-direction: column; */
+  gap: 24px;
+  background: #f8f9fa;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* Title */
+.kpi-360-admindashboard-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+}
+
+/* KPI Cards Grid */
+.kpi-360-admindashboard-kpis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.kpi-360-admindashboard-kpi-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.kpi-360-admindashboard-kpi-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.kpi-360-admindashboard-kpi-value {
+  font-size: 22px;
+  font-weight: 600;
+  color: #6c63ff;
+}
+
+.kpi-360-admindashboard-kpi-label {
+  font-size: 14px;
+  color: #666;
+  margin-top: 6px;
+  display: block;
+}
+
+/* Charts Row */
+.kpi-360-admindashboard-charts-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+/* Chart Box */
+.kpi-360-admindashboard-chart,
+.kpi-360-admindashboard-chart-full {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+}
+
+.kpi-360-admindashboard-chart-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #333;
+}
+
+/* Full Width Chart */
+.kpi-360-admindashboard-chart-full {
+  grid-column: span 2;
+}
+
+/* Responsive Design */
+@media (max-width: 1280px) {
+  .kpi-360-admindashboard-charts-row {
+    grid-template-columns: 1fr;
+  }
+
+  .kpi-360-admindashboard-chart-full {
+    grid-column: span 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .kpi-360-admindashboard {
+    padding: 12px;
+    gap: 16px;
+  }
+
+  .kpi-360-admindashboard-title {
+    font-size: 22px;
+  }
+
+  .kpi-360-admindashboard-kpis {
+    grid-template-columns: 1fr;
+  }
+}

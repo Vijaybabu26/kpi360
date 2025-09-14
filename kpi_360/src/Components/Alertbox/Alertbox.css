@@ -1,0 +1,77 @@
+.kpi-360-alertmodel-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.kpi-360-alertmodel-box {
+  background: #fff;
+  border-radius: 10px;
+  width: 350px;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+  overflow: hidden;
+  text-align: center;
+}
+
+.kpi-360-alertmodel-header {
+  background: #f6b26b;
+  padding: 20px;
+  position: relative;
+}
+
+.kpi-360-alertmodel-icon {
+  font-size: 40px;
+  color: white;
+}
+
+.kpi-360-alertmodel-close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  background: transparent;
+  border: none;
+  font-size: 18px;
+  color: #fff;
+  cursor: pointer;
+}
+
+.kpi-360-alertmodel-body {
+  padding: 20px;
+}
+
+.kpi-360-alertmodel-title {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.kpi-360-alertmodel-message {
+  color: #555;
+  font-size: 14px;
+}
+
+.kpi-360-alertmodel-footer {
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+}
+
+.kpi-360-alertmodel-btn {
+  padding: 8px 18px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.kpi-360-alertmodel-btn-ok {
+  background: #f6b26b;
+  color: white;
+}

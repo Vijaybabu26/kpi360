@@ -1,0 +1,133 @@
+.kpi-360-depart-crud-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.kpi-360-depart-crud-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.kpi-360-depart-crud-title {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.kpi-360-depart-crud-create-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+.kpi-360-depart-crud-create-btn:hover {
+  background: #1e4ed8;
+}
+
+.kpi-360-depart-crud-search-wrapper {
+  margin-bottom: 15px;
+}
+.kpi-360-depart-crud-search {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 8px 12px;
+  width: 250px;
+}
+
+.kpi-360-depart-crud-table-wrapper {
+  overflow-x: auto;
+}
+
+.kpi-360-depart-crud-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 15px;
+}
+
+.kpi-360-depart-crud-table th,
+.kpi-360-depart-crud-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+.kpi-360-depart-crud-table th {
+  background: #f5f5f5;
+  font-weight: bold;
+}
+
+.kpi-360-depart-crud-table tr:hover {
+  background: #f9f9f9;
+}
+
+.kpi-360-depart-crud-head-name {
+  font-weight: 600;
+}
+.kpi-360-depart-crud-head-email {
+  font-size: 12px;
+  color: #666;
+}
+.kpi-360-depart-crud-na {
+  color: #aaa;
+}
+
+.kpi-360-depart-crud-actions button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-right: 5px;
+  font-size: 16px;
+}
+.kpi-360-depart-crud-actions button:hover {
+  opacity: 0.7;
+}
+
+.kpi-360-depart-crud-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.kpi-360-depart-crud-entries-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.kpi-360-depart-crud-entries {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 5px 8px;
+}
+
+.kpi-360-depart-crud-pagination {
+  display: flex;
+  gap: 5px;
+}
+.kpi-360-depart-crud-page-btn {
+  border: 1px solid #ccc;
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+}
+.kpi-360-depart-crud-page-btn.active {
+  background: #2563eb;
+  color: white;
+  border-color: #2563eb;
+}
+.kpi-360-depart-crud-page-btn:hover {
+  background: #f1f5f9;
+}
+
+.kpi-360-depart-crud-loading,
+.kpi-360-depart-crud-error {
+  font-size: 16px;
+  margin: 20px;
+}
+.kpi-360-depart-crud-error {
+  color: red;
+}

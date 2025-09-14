@@ -1,0 +1,211 @@
+/* A single file for all CSS styles */
+
+/* Container */
+.kpi-360-company-profile-container {
+  max-width: 800px;
+  margin: 40px auto;
+  background: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  font-family: "Inter", sans-serif;
+  color: #111827;
+}
+
+/* Header */
+.kpi-360-company-profile-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 16px;
+  margin-bottom: 24px;
+}
+
+.kpi-360-company-profile-logo {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #f3f4f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 24px;
+  color: #374151;
+}
+
+.kpi-360-company-profile-logo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.kpi-360-company-profile-logo-placeholder {
+  font-size: 24px;
+}
+
+.kpi-360-company-profile-header-info {
+  flex: 1;
+  margin-left: 16px;
+}
+
+.kpi-360-company-profile-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.kpi-360-company-profile-subtitle {
+  font-size: 14px;
+  color: #6b7280;
+  margin: 4px 0 0;
+}
+
+.kpi-360-company-profile-view-btn {
+  background: #f9fafb;
+  border: 1px solid #d1d5db;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.kpi-360-company-profile-view-btn:hover {
+  background: #f3f4f6;
+}
+
+/* Form Section */
+.kpi-360-company-profile-section-title {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+.kpi-360-company-profile-details p {
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+.kpi-360-company-profile-field {
+  margin-bottom: 20px;
+}
+
+.kpi-360-company-profile-field label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #374151;
+}
+
+.kpi-360-company-profile-input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #111827;
+  background: #f9fafb;
+}
+
+.kpi-360-company-profile-input:focus {
+  outline: none;
+  border-color: #2563eb;
+  background: #fff;
+}
+
+/* Logo Upload */
+.kpi-360-company-profile-logo-upload {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.kpi-360-company-profile-logo-preview {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+}
+
+/* Branding Checkboxes */
+.kpi-360-company-profile-checkbox {
+  display: flex;
+  align-items: center;
+  margin-top: 8px;
+  font-size: 14px;
+  color: #374151;
+}
+
+.kpi-360-company-profile-checkbox input {
+  margin-right: 8px;
+  cursor: pointer;
+}
+
+/* Actions */
+.kpi-360-company-profile-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.kpi-360-company-profile-cancel-btn {
+  background: #f9fafb;
+  border: 1px solid #d1d5db;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.kpi-360-company-profile-cancel-btn:hover {
+  background: #f3f4f6;
+}
+
+.kpi-360-company-profile-save-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.kpi-360-company-profile-save-btn:hover {
+  background: #1d4ed8;
+}
+
+/* Loading & Error */
+.kpi-360-company-profile-loading,
+.kpi-360-company-profile-error {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 16px;
+}
+
+.kpi-360-company-profile-error {
+  color: #dc2626;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+  .kpi-360-company-profile-container {
+    padding: 16px;
+    margin: 20px;
+  }
+  .kpi-360-company-profile-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .kpi-360-company-profile-header-info {
+    margin: 16px 0;
+  }
+  .kpi-360-company-profile-view-btn {
+    align-self: flex-end;
+  }
+}

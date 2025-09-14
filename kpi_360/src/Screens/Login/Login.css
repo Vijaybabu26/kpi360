@@ -1,0 +1,174 @@
+.kpi-360-login-container {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+}
+
+.kpi-360-login-left {
+  flex: 1;
+  display: none; /* Hide image on small screens */
+}
+
+.kpi-360-login-bg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.kpi-360-login-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 2rem;
+  background: #ffffff;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.kpi-360-login-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem; /* Adjusted for subtitle spacing */
+  color: #1a202c;
+  text-align: center;
+}
+
+.kpi-360-login-subtitle {
+  font-size: 1rem;
+  color: #4a5568;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.kpi-360-login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.kpi-360-login-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.kpi-360-login-label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  color: #4a5568;
+}
+
+.kpi-360-login-input {
+  padding: 0.75rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.kpi-360-login-input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+  outline: none;
+}
+
+.kpi-360-login-error {
+  font-size: 0.75rem;
+  color: #e53e3e;
+  margin-top: 0.25rem;
+}
+
+.kpi-360-login-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.875rem;
+  margin: 0.5rem 0;
+}
+
+.kpi-360-login-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #4a5568;
+}
+
+.kpi-360-login-forgot {
+  color: #007bff;
+  text-decoration: none;
+  font-size: 0.875rem;
+}
+
+.kpi-360-login-forgot:hover {
+  text-decoration: underline;
+}
+
+.kpi-360-login-btn {
+  padding: 0.75rem;
+  background: #007bff;
+  border: none;
+  border-radius: 0.375rem;
+  color: white;
+  font-weight: 600;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.kpi-360-login-btn:hover:not(:disabled) {
+  background: #0056b3;
+}
+
+.kpi-360-login-btn:disabled {
+  background: #a0aec0;
+  cursor: not-allowed;
+}
+
+.kpi-360-login-msg {
+  margin-top: 1rem;
+  text-align: center;
+  font-size: 0.875rem;
+  padding: 0.5rem;
+  border-radius: 0.375rem;
+}
+
+.kpi-360-login-msg.success {
+  background: #f0fff4;
+  color: #2f855a;
+}
+
+.kpi-360-login-msg.error {
+  background: #fff5f5;
+  color: #e53e3e;
+}
+
+.kpi-360-login-register {
+  margin-top: 1rem;
+  text-align: center;
+  font-size: 0.875rem;
+  color: #4a5568;
+}
+
+/* Responsive design */
+@media (min-width: 768px) {
+  .kpi-360-login-left {
+    display: block;
+  }
+  .kpi-360-login-right {
+    max-width: 500px;
+  }
+}
+
+@media (max-width: 767px) {
+  .kpi-360-login-container {
+    flex-direction: column;
+  }
+  .kpi-360-login-right {
+    padding: 1.5rem;
+  }
+}
