@@ -2,7 +2,10 @@ package com.kpi360.repository;
 
 import com.kpi360.model.Employee;
 import com.kpi360.model.LeaveBalance;
-import com.kpi360.model.LeaveBalance.LeaveType;
+import com.kpi360.model.LeaveType;
+import com.kpi360.model.LeaveRequest;
+
+import org.springframework.data.jpa.domain.Specification;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.query.Param;
@@ -15,7 +18,8 @@ public interface LeaveBalanceRepository extends JpaRepository<LeaveBalance, Long
 
     List<LeaveBalance> findByLeaveemployee(Employee employee);
 
-    Optional<LeaveBalance> findByLeaveemployeeAndLeaveType(Employee employee, LeaveType leaveType);
+//    Optional<LeaveBalance> findByLeaveemployeeAndLeaveType(Employee employee, LeaveType leaveType);
+    Optional<LeaveBalance> findByLeaveemployee_empIdAndLeaveType(Long empId, LeaveType leaveType);
 
     List<LeaveBalance> findByLeaveyear(Integer leaveyear);
 
@@ -60,9 +64,15 @@ public interface LeaveBalanceRepository extends JpaRepository<LeaveBalance, Long
     List<LeaveBalance> findByLeaveemployee_EmpIdAndLeaveyear(Long empId, Integer leaveyear);
 
     // Find leave balances for a specific employee and leave type
-    List<LeaveBalance> findByLeaveemployee_EmpIdAndLeaveType(Long empId, LeaveBalance.LeaveType leaveType);
+//    Optional<LeaveBalance> findByLeaveemployee_EmpIdAndLeaveType(Long empId, LeaveRequest.LeaveType leaveType);
 
     // Find leave balance for a specific employee, leave type, and year (unique record)
-    LeaveBalance findByLeaveemployee_EmpIdAndLeaveTypeAndLeaveyear(Long empId, LeaveBalance.LeaveType leaveType, Integer leaveyear);
+    LeaveBalance findByLeaveemployee_EmpIdAndLeaveTypeAndLeaveyear(Long empId, LeaveType leaveType, Integer leaveyear);
+
+	List<LeaveBalance> findAll(Specification<LeaveBalance> spec);
+	
+//    List<LeaveBalance> findByLeaveemployee(Employee employee);
+    
+	Optional<LeaveBalance> findByLeaveemployeeAndLeaveTypeAndLeaveyear(Employee employee, LeaveType leaveType, Integer year);
 
 }

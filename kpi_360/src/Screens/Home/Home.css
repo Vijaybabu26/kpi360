@@ -1,107 +1,180 @@
-/* Dashboard Container */
-.kpi-360-admindashboard {
-  padding: 20px;
-  display: flex;
-  /* flex-direction: column; */
-  gap: 24px;
-  background: #f8f9fa;
+.kpi-360-adminhome {
+  font-family: Arial, sans-serif;
+  background: #f8f9fb;
   min-height: 100vh;
-  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
 }
 
-/* Title */
-.kpi-360-admindashboard-title {
-  font-size: 28px;
-  font-weight: 700;
-  color: #333;
-}
-
-/* KPI Cards Grid */
-.kpi-360-admindashboard-kpis {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 20px;
-}
-
-.kpi-360-admindashboard-kpi-card {
-  background: #fff;
-  border-radius: 12px;
-  padding: 24px;
-  text-align: center;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.kpi-360-admindashboard-kpi-card:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
-}
-
-.kpi-360-admindashboard-kpi-value {
-  font-size: 22px;
-  font-weight: 600;
-  color: #6c63ff;
-}
-
-.kpi-360-admindashboard-kpi-label {
-  font-size: 14px;
-  color: #666;
-  margin-top: 6px;
-  display: block;
-}
-
-/* Charts Row */
-.kpi-360-admindashboard-charts-row {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 20px;
-}
-
-/* Chart Box */
-.kpi-360-admindashboard-chart,
-.kpi-360-admindashboard-chart-full {
-  background: #fff;
-  border-radius: 12px;
-  padding: 20px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+/* Header */
+.kpi-360-adminhome-header {
+  background: #4f46e5;
+  color: white;
   display: flex;
-  flex-direction: column;
+  justify-content: space-between;
+  padding: 12px 24px;
+  align-items: center;
 }
 
-.kpi-360-admindashboard-chart-title {
-  font-size: 18px;
-  font-weight: 600;
+.kpi-360-adminhome-header-left span,
+.kpi-360-adminhome-header-right span {
+  margin-right: 16px;
+  font-weight: 500;
+}
+
+.kpi-360-adminhome-header-right .profile {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+/* Dashboard Section */
+.kpi-360-adminhome-dashboard {
+  background: white;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.kpi-360-adminhome-dashboard h2 {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.kpi-360-adminhome-dashboard .buttons {
+  margin-top: 12px;
+}
+
+.kpi-360-adminhome-dashboard button {
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+  margin-right: 8px;
+  cursor: pointer;
+}
+
+.kpi-360-adminhome-dashboard button.active {
+  background: #4f46e5;
+  color: white;
+}
+
+/* Portfolio Section */
+.kpi-360-adminhome-portfolio {
+  background: white;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.kpi-360-adminhome-portfolio .cards {
+  display: flex;
+  gap: 16px;
+  margin: 16px 0;
+}
+
+.kpi-360-adminhome-portfolio .card {
+  flex: 1;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 12px;
+  text-align: center;
+}
+
+.kpi-360-adminhome-portfolio .value {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.kpi-360-adminhome-portfolio .negative {
+  color: red;
+}
+
+.kpi-360-adminhome-portfolio .positive {
+  color: green;
+}
+
+.kpi-360-adminhome-portfolio .positive-blue {
+  color: #2563eb;
+}
+
+.kpi-360-adminhome-portfolio .report-btn {
+  background: #4f46e5;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Bottom Section Grid */
+.kpi-360-adminhome-bottom {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin: 20px;
+}
+
+.kpi-360-adminhome-support,
+.kpi-360-adminhome-timeline {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.kpi-360-adminhome-support .percentage {
+  color: green;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.kpi-360-adminhome-support .progress {
+  background: #e5e7eb;
+  height: 8px;
+  border-radius: 6px;
+  margin: 12px 0;
+}
+
+.kpi-360-adminhome-support .progress-bar {
+  background: #4f46e5;
+  height: 8px;
+  border-radius: 6px;
+  width: 100%;
+}
+
+.kpi-360-adminhome-support .orders {
+  font-weight: bold;
+  color: #059669;
+}
+
+.kpi-360-adminhome-timeline ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.kpi-360-adminhome-timeline li {
   margin-bottom: 12px;
-  color: #333;
 }
 
-/* Full Width Chart */
-.kpi-360-admindashboard-chart-full {
-  grid-column: span 2;
+.kpi-360-adminhome-timeline .time {
+  font-weight: bold;
+  margin-right: 6px;
 }
 
-/* Responsive Design */
-@media (max-width: 1280px) {
-  .kpi-360-admindashboard-charts-row {
-    grid-template-columns: 1fr;
-  }
-
-  .kpi-360-admindashboard-chart-full {
-    grid-column: span 1;
-  }
+.kpi-360-adminhome-timeline .highlight {
+  color: #16a34a;
 }
 
-@media (max-width: 768px) {
-  .kpi-360-admindashboard {
-    padding: 12px;
-    gap: 16px;
-  }
-
-  .kpi-360-admindashboard-title {
-    font-size: 22px;
-  }
-
-  .kpi-360-admindashboard-kpis {
-    grid-template-columns: 1fr;
-  }
+.kpi-360-adminhome-timeline .messages-btn {
+  margin-top: 12px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 16px;
+  cursor: pointer;
 }

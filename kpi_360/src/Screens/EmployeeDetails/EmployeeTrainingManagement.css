@@ -1,0 +1,392 @@
+.kpi-360-trainingmanagement-section {
+  padding: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  background: #f9fafb;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.kpi-360-trainingmanagement-subsection {
+  margin-bottom: 32px;
+}
+
+.kpi-360-trainingmanagement-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.kpi-360-trainingmanagement-header h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #1f2a44;
+}
+
+.kpi-360-trainingmanagement-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.kpi-360-trainingmanagement-table th,
+.kpi-360-trainingmanagement-table td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.kpi-360-trainingmanagement-table th {
+  background: #f1f5f9;
+  font-weight: 600;
+  color: #374151;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+}
+
+.kpi-360-trainingmanagement-table td {
+  font-size: 0.875rem;
+  color: #4b5563;
+}
+
+.kpi-360-trainingmanagement-status.assigned {
+  color: #3b82f6;
+  font-weight: 500;
+}
+
+.kpi-360-trainingmanagement-status.in_progress {
+  color: #f59e0b;
+  font-weight: 500;
+}
+
+.kpi-360-trainingmanagement-status.completed {
+  color: #10b981;
+  font-weight: 500;
+}
+
+.kpi-360-trainingmanagement-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 16px;
+  background: #fff;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 24px;
+}
+
+.kpi-360-trainingmanagement-summary p {
+  margin: 0;
+  font-size: 0.875rem;
+  color: #4b5563;
+}
+
+.kpi-360-trainingmanagement-summary p::before {
+  content: '• ';
+  color: #3b82f6;
+}
+
+.kpi-360-trainingmanagement-form-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  overflow-y: auto;
+  padding: 24px;
+}
+
+.kpi-360-trainingmanagement-form-box {
+  background: #fff;
+  padding: 24px;
+  border-radius: 8px;
+  max-width: 500px;
+  width: 100%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.kpi-360-trainingmanagement-form-box h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1f2a44;
+  margin-bottom: 16px;
+}
+
+.kpi-360-trainingmanagement-field {
+  margin-bottom: 20px;
+}
+
+.kpi-360-trainingmanagement-field label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: #374151;
+  font-size: 0.875rem;
+}
+
+.kpi-360-trainingmanagement-field input,
+.kpi-360-trainingmanagement-field select,
+.kpi-360-trainingmanagement-field textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  color: #1f2a44;
+  background: #f9fafb;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.kpi-360-trainingmanagement-field input:focus,
+.kpi-360-trainingmanagement-field select:focus,
+.kpi-360-trainingmanagement-field textarea:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+
+.kpi-360-trainingmanagement-field textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.kpi-360-trainingmanagement-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
+.kpi-360-trainingmanagement-save-btn,
+.kpi-360-trainingmanagement-cancel-btn,
+.kpi-360-trainingmanagement-action-btn,
+.kpi-360-trainingmanagement-edit-btn,
+.kpi-360-trainingmanagement-upload-btn,
+.kpi-360-trainingmanagement-verify-btn,
+.kpi-360-trainingmanagement-delete-btn,
+.kpi-360-trainingmanagement-download-btn {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.kpi-360-trainingmanagement-save-btn {
+  background: #10b981;
+  color: #fff;
+}
+
+.kpi-360-trainingmanagement-cancel-btn {
+  background: #ef4444;
+  color: #fff;
+}
+
+.kpi-360-trainingmanagement-action-btn {
+  background: #3b82f6;
+  color: #fff;
+}
+
+.kpi-360-trainingmanagement-edit-btn {
+  background: #f59e0b;
+  color: #fff;
+}
+
+.kpi-360-trainingmanagement-upload-btn {
+  background: #06b6d4;
+  color: #fff;
+}
+
+.kpi-360-trainingmanagement-verify-btn {
+  background: #10b981;
+  color: #fff;
+}
+
+.kpi-360-trainingmanagement-delete-btn {
+  background: #ef4444;
+  color: #fff;
+}
+
+.kpi-360-trainingmanagement-download-btn {
+  background: #6b7280;
+  color: #fff;
+}
+
+.kpi-360-trainingmanagement-save-btn:hover,
+.kpi-360-trainingmanagement-cancel-btn:hover,
+.kpi-360-trainingmanagement-action-btn:hover,
+.kpi-360-trainingmanagement-edit-btn:hover,
+.kpi-360-trainingmanagement-upload-btn:hover,
+.kpi-360-trainingmanagement-verify-btn:hover,
+.kpi-360-trainingmanagement-delete-btn:hover,
+.kpi-360-trainingmanagement-download-btn:hover {
+  filter: brightness(90%);
+  transform: translateY(-1px);
+}
+
+.kpi-360-trainingmanagement-save-btn:focus,
+.kpi-360-trainingmanagement-cancel-btn:focus,
+.kpi-360-trainingmanagement-action-btn:focus,
+.kpi-360-trainingmanagement-edit-btn:focus,
+.kpi-360-trainingmanagement-upload-btn:focus,
+.kpi-360-trainingmanagement-verify-btn:focus,
+.kpi-360-trainingmanagement-delete-btn:focus,
+.kpi-360-trainingmanagement-download-btn:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.3);
+}
+
+.kpi-360-trainingmanagement-save-btn:disabled,
+.kpi-360-trainingmanagement-cancel-btn:disabled,
+.kpi-360-trainingmanagement-action-btn:disabled,
+.kpi-360-trainingmanagement-edit-btn:disabled,
+.kpi-360-trainingmanagement-upload-btn:disabled,
+.kpi-360-trainingmanagement-verify-btn:disabled,
+.kpi-360-trainingmanagement-delete-btn:disabled,
+.kpi-360-trainingmanagement-download-btn:disabled {
+  background: #d1d5db;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.kpi-360-trainingmanagement-error {
+  color: #dc2626;
+  font-size: 0.875rem;
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+
+.kpi-360-trainingmanagement-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 24px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.kpi-360-trainingmanagement-entries-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.875rem;
+  color: #4b5563;
+}
+
+.kpi-360-trainingmanagement-entries {
+  padding: 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background: #fff;
+  font-size: 0.875rem;
+}
+
+.kpi-360-trainingmanagement-pagination {
+  display: flex;
+  gap: 8px;
+}
+
+.kpi-360-trainingmanagement-page-btn {
+  padding: 8px 12px;
+  border: 1px solid #d1d5db;
+  background: #fff;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.kpi-360-trainingmanagement-page-btn:hover {
+  background: #f1f5f9;
+}
+
+.kpi-360-trainingmanagement-page-btn.active {
+  background: #3b82f6;
+  color: #fff;
+  border-color: #3b82f6;
+}
+
+.kpi-360-trainingmanagement-page-btn:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .kpi-360-trainingmanagement-section {
+    padding: 16px;
+  }
+
+  .kpi-360-trainingmanagement-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  .kpi-360-trainingmanagement-table th,
+  .kpi-360-trainingmanagement-table td {
+    min-width: 120px;
+  }
+
+  .kpi-360-trainingmanagement-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .kpi-360-trainingmanagement-form-box {
+    max-width: 90%;
+    padding: 16px;
+  }
+
+  .kpi-360-trainingmanagement-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .kpi-360-trainingmanagement-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .kpi-360-trainingmanagement-table th,
+  .kpi-360-trainingmanagement-table td {
+    padding: 8px;
+    font-size: 0.75rem;
+  }
+
+  .kpi-360-trainingmanagement-save-btn,
+  .kpi-360-trainingmanagement-cancel-btn,
+  .kpi-360-trainingmanagement-action-btn,
+  .kpi-360-trainingmanagement-edit-btn,
+  .kpi-360-trainingmanagement-upload-btn,
+  .kpi-360-trainingmanagement-verify-btn,
+  .kpi-360-trainingmanagement-delete-btn,
+  .kpi-360-trainingmanagement-download-btn {
+    padding: 8px 12px;
+    font-size: 0.75rem;
+  }
+
+  .kpi-360-trainingmanagement-form-box h2 {
+    font-size: 1.125rem;
+  }
+
+  .kpi-360-trainingmanagement-field input,
+  .kpi-360-trainingmanagement-field select,
+  .kpi-360-trainingmanagement-field textarea {
+    font-size: 0.75rem;
+  }
+}

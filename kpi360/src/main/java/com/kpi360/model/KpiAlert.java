@@ -13,7 +13,7 @@ public class KpiAlert {
 
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "kpi_360_kpi_id", nullable = false)
-    private KpiMaster kpi_360_kpi;
+    private KpiMaster kpiMaster;
 
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "kpi_360_emp_id")
@@ -25,6 +25,9 @@ public class KpiAlert {
     @Enumerated(EnumType.STRING)
     @Column(name = "kpi_360_alert_type")
     private AlertType kpi_360_alertType = AlertType.IN_APP;
+    
+    @Column(name = "kpi_360_condition")
+    private String alertCondition;
 
     @Column(name = "kpi_360_is_active", nullable = false)
     private boolean kpi_360_isActive = true;
@@ -47,12 +50,14 @@ public class KpiAlert {
 		this.kpi_360_alertId = kpi_360_alertId;
 	}
 
-	public KpiMaster getKpi_360_kpi() {
-		return kpi_360_kpi;
+	
+
+	public KpiMaster getKpiMaster() {
+		return kpiMaster;
 	}
 
-	public void setKpi_360_kpi(KpiMaster kpi_360_kpi) {
-		this.kpi_360_kpi = kpi_360_kpi;
+	public void setKpiMaster(KpiMaster kpiMaster) {
+		this.kpiMaster = kpiMaster;
 	}
 
 	public Employee getKpi_360_employee() {
@@ -103,26 +108,38 @@ public class KpiAlert {
 		this.kpi_360_lastTriggered = kpi_360_lastTriggered;
 	}
 
-	@Override
-	public String toString() {
-		return "KpiAlert [kpi_360_alertId=" + kpi_360_alertId + ", kpi_360_kpi=" + kpi_360_kpi + ", kpi_360_employee="
-				+ kpi_360_employee + ", kpi_360_thresholdValue=" + kpi_360_thresholdValue + ", kpi_360_alertType="
-				+ kpi_360_alertType + ", kpi_360_isActive=" + kpi_360_isActive + ", kpi_360_createdOn="
-				+ kpi_360_createdOn + ", kpi_360_lastTriggered=" + kpi_360_lastTriggered + "]";
-	}
+	
+	
 
-	public KpiAlert(Long kpi_360_alertId, KpiMaster kpi_360_kpi, Employee kpi_360_employee,
-			Double kpi_360_thresholdValue, AlertType kpi_360_alertType, boolean kpi_360_isActive,
+	public KpiAlert(Long kpi_360_alertId, KpiMaster kpiMaster, Employee kpi_360_employee, Double kpi_360_thresholdValue,
+			AlertType kpi_360_alertType, String alertCondition, boolean kpi_360_isActive,
 			LocalDateTime kpi_360_createdOn, LocalDateTime kpi_360_lastTriggered) {
 		super();
 		this.kpi_360_alertId = kpi_360_alertId;
-		this.kpi_360_kpi = kpi_360_kpi;
+		this.kpiMaster = kpiMaster;
 		this.kpi_360_employee = kpi_360_employee;
 		this.kpi_360_thresholdValue = kpi_360_thresholdValue;
 		this.kpi_360_alertType = kpi_360_alertType;
+		this.alertCondition = alertCondition;
 		this.kpi_360_isActive = kpi_360_isActive;
 		this.kpi_360_createdOn = kpi_360_createdOn;
 		this.kpi_360_lastTriggered = kpi_360_lastTriggered;
+	}
+
+	@Override
+	public String toString() {
+		return "KpiAlert [kpi_360_alertId=" + kpi_360_alertId + ", kpiMaster=" + kpiMaster + ", kpi_360_employee="
+				+ kpi_360_employee + ", kpi_360_thresholdValue=" + kpi_360_thresholdValue + ", kpi_360_alertType="
+				+ kpi_360_alertType + ", alertCondition=" + alertCondition + ", kpi_360_isActive=" + kpi_360_isActive
+				+ ", kpi_360_createdOn=" + kpi_360_createdOn + ", kpi_360_lastTriggered=" + kpi_360_lastTriggered + "]";
+	}
+
+	public String getAlertCondition() {
+		return alertCondition;
+	}
+
+	public void setAlertCondition(String alertCondition) {
+		this.alertCondition = alertCondition;
 	}
 
 	public KpiAlert() {

@@ -27,7 +27,7 @@ public interface EmployeeRepository extends JpaRepository<Employee, Long> {
 
     List<Employee> findByempdepartment(Department empdepartment);
 
-    List<Employee> findByEmpName(String empName);
+//    List<Employee> findByEmpName(String empName);
     List<Employee> findByEmpNameContainingIgnoreCase(String keyword);
 
     List<Employee> findByEmpdesignation(String empdesignation);
@@ -66,6 +66,8 @@ public interface EmployeeRepository extends JpaRepository<Employee, Long> {
 	List<Employee> findByEmpemailContainingIgnoreCase(String searchKeyword);
 
 	List<Employee> findAll(Specification<Employee> spec);
+
+	Optional<Employee> findByEmpName(String currentUsername);
 
 //	Page<Employee> findByFilters(String name, String email, String designation, Long deptId, Long compId,
 //			Pageable pageable);

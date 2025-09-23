@@ -47,6 +47,10 @@ public class EmployeeKpi {
     
     
     
+	
+
+
+
 	public EmployeeKpi(Long empkpiId, Employee empkpiemployee, KpiMaster empkpi, Double empkpitargetValue,
 			Double empkpiachievedValue, LocalDate empkpiperiodStart, LocalDate empkpiperiodEnd,
 			Double empkpiprogressPercentage, LocalDateTime empkpilastUpdated, Status empkpistatus) {
@@ -72,6 +76,14 @@ public class EmployeeKpi {
 				+ ", empkpiperiodStart=" + empkpiperiodStart + ", empkpiperiodEnd=" + empkpiperiodEnd
 				+ ", empkpiprogressPercentage=" + empkpiprogressPercentage + ", empkpilastUpdated=" + empkpilastUpdated
 				+ ", empkpistatus=" + empkpistatus + "]";
+	}
+
+
+
+
+	public EmployeeKpi() {
+		super();
+		// TODO Auto-generated constructor stub
 	}
 
 
@@ -193,13 +205,8 @@ public class EmployeeKpi {
 	public void setEmpkpistatus(Status empkpistatus) {
 		this.empkpistatus = empkpistatus;
 	}
-
-
-
-	public EmployeeKpi() {
-		super();
-		// TODO Auto-generated constructor stub
-	}
+	
+	
     
     
 }

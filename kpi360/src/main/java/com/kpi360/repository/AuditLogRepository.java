@@ -2,6 +2,8 @@ package com.kpi360.repository;
 
 import com.kpi360.model.AuditLog;
 import com.kpi360.model.Employee;
+
+import org.springframework.data.jpa.domain.Specification;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.query.Param;
@@ -33,4 +35,6 @@ public interface AuditLogRepository extends JpaRepository<AuditLog, Long> {
                                         @Param("end") LocalDateTime end);
 
     List<AuditLog> findByLogchangedByAndLogaffectedTable(Employee employee, String tableName);
+
+	List<AuditLog> findAll(Specification<AuditLog> spec);
 }

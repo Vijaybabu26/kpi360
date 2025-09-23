@@ -14,8 +14,8 @@ public class LeaveBalance {
     @JoinColumn(name = "kpi_360_emp_id", nullable = false)
     private Employee leaveemployee;
 
-    @Enumerated(EnumType.STRING)
-    @Column(name = "kpi_360_leave_type", nullable = false)
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "kpi_360_leave_type_id", nullable = false)
     private LeaveType leaveType;
 
     @Column(name = "kpi_360_balance", nullable = false)
@@ -32,10 +32,6 @@ public class LeaveBalance {
 
     @Column(name = "kpi_360_last_updated")
     private LocalDateTime leavelastUpdated = LocalDateTime.now();
-
-    public enum LeaveType {
-        ANNUAL, SICK, CASUAL, MATERNITY, PATERNITY
-    }
 
 	public Long getLeavebalanceId() {
 		return leavebalanceId;

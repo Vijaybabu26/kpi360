@@ -1,0 +1,324 @@
+.kpi-360-employeedetails-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #f4f6f8;
+}
+
+.kpi-360-employeedetails-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.kpi-360-employeedetails-title {
+  font-size: 28px;
+  font-weight: 600;
+  color: #1a3c34;
+}
+
+.kpi-360-employeedetails-back-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  background-color: #6c757d;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s;
+}
+
+.kpi-360-employeedetails-back-btn:hover {
+  background-color: #5a6268;
+}
+
+.kpi-360-employeedetails-profile-card {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  margin-bottom: 30px;
+}
+
+.kpi-360-employeedetails-profile {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.kpi-360-employeedetails-photo-section {
+  text-align: center;
+}
+
+.kpi-360-employeedetails-photo {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #e9ecef;
+}
+
+.kpi-360-employeedetails-photo-placeholder {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background-color: #e9ecef;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 60px;
+  color: #6c757d;
+  border: 3px solid #e9ecef;
+}
+
+.kpi-360-employeedetails-info {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 15px;
+  font-size: 16px;
+}
+
+.kpi-360-employeedetails-field label {
+  font-weight: 600;
+  color: #495057;
+}
+
+.kpi-360-employeedetails-field span {
+  color: #212529;
+}
+
+.kpi-360-employeedetails-status.active {
+  color: #28a745;
+  font-weight: bold;
+}
+
+.kpi-360-employeedetails-status.inactive {
+  color: #dc3545;
+  font-weight: bold;
+}
+
+.kpi-360-employeedetails-actions {
+  grid-column: span 2;
+  text-align: right;
+  margin-top: 20px;
+}
+
+.kpi-360-employeedetails-edit-btn,
+.kpi-360-employeedetails-delete-btn,
+.kpi-360-employeedetails-save-btn,
+.kpi-360-employeedetails-cancel-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s;
+}
+
+.kpi-360-employeedetails-edit-btn {
+  background-color: #007bff;
+  color: white;
+  margin-right: 10px;
+}
+
+.kpi-360-employeedetails-edit-btn:hover {
+  background-color: #0056b3;
+}
+
+.kpi-360-employeedetails-delete-btn {
+  background-color: #dc3545;
+  color: white;
+}
+
+.kpi-360-employeedetails-delete-btn:hover {
+  background-color: #c82333;
+}
+
+.kpi-360-employeedetails-tabs {
+  display: flex;
+  border-bottom: 2px solid #e9ecef;
+  margin-bottom: 20px;
+}
+
+.kpi-360-employeedetails-tab {
+  padding: 12px 24px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  color: #495057;
+  transition: color 0.3s, border-bottom 0.3s;
+}
+
+.kpi-360-employeedetails-tab.active {
+  border-bottom: 3px solid #007bff;
+  font-weight: 600;
+  color: #007bff;
+}
+
+.kpi-360-employeedetails-tab:hover {
+  color: #007bff;
+}
+
+.kpi-360-employeedetails-content {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.kpi-360-employeedetails-section {
+  margin-top: 20px;
+}
+
+.kpi-360-employeedetails-section h2 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #1a3c34;
+}
+
+.kpi-360-employeedetails-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.kpi-360-employeedetails-table th,
+.kpi-360-employeedetails-table td {
+  padding: 12px;
+  border: 1px solid #e9ecef;
+  text-align: left;
+}
+
+.kpi-360-employeedetails-table th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+  color: #495057;
+}
+
+.kpi-360-employeedetails-table tbody tr:hover {
+  background-color: #f1f3f5;
+}
+
+.kpi-360-employeedetails-filters {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.kpi-360-employeedetails-filters input,
+.kpi-360-employeedetails-filters select {
+  padding: 10px;
+  border: 1px solid #ced4da;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.kpi-360-employeedetails-form-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.kpi-360-employeedetails-form-box {
+  background-color: white;
+  padding: 25px;
+  border-radius: 10px;
+  width: 500px;
+  max-width: 90%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.kpi-360-employeedetails-form-box h2 {
+  font-size: 22px;
+  margin-bottom: 20px;
+  color: #1a3c34;
+}
+
+.kpi-360-employeedetails-field {
+  margin-bottom: 15px;
+}
+
+.kpi-360-employeedetails-field label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 600;
+  color: #495057;
+}
+
+.kpi-360-employeedetails-field input,
+.kpi-360-employeedetails-field select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ced4da;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.kpi-360-employeedetails-field input:disabled {
+  background-color: #e9ecef;
+}
+
+.kpi-360-employeedetails-file-input {
+  padding: 3px;
+}
+
+.kpi-360-employeedetails-photo-preview {
+  margin-top: 10px;
+}
+
+.kpi-360-employeedetails-preview-img {
+  max-width: 100px;
+  max-height: 100px;
+  border-radius: 6px;
+  margin-top: 5px;
+}
+
+.kpi-360-employeedetails-save-btn {
+  background-color: #28a745;
+  color: white;
+}
+
+.kpi-360-employeedetails-save-btn:hover {
+  background-color: #218838;
+}
+
+.kpi-360-employeedetails-cancel-btn {
+  background-color: #6c757d;
+  color: white;
+  margin-right: 10px;
+}
+
+.kpi-360-employeedetails-cancel-btn:hover {
+  background-color: #5a6268;
+}
+
+.kpi-360-employeedetails-role-form,
+.kpi-360-employeedetails-skill-form {
+  margin-bottom: 20px;
+  display: flex;
+  gap: 15px;
+  align-items: flex-end;
+}
+
+.kpi-360-employeedetails-loading,
+.kpi-360-employeedetails-error {
+  text-align: center;
+  padding: 20px;
+  font-size: 16px;
+  color: #dc3545;
+}

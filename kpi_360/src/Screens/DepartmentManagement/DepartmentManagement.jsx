@@ -198,7 +198,6 @@ const DepartmentManagement = () => {
         <table className="kpi-360-depart-crud-table">
           <thead>
             <tr>
-              <th>ID</th>
               <th>Department Name</th>
               <th>Description</th>
               <th>Head</th>
@@ -210,23 +209,34 @@ const DepartmentManagement = () => {
           <tbody>
             {currentDepartments.map((dept) => (
               <tr key={dept.deptId}>
-                <td>{dept.deptId}</td>
                 <td>{dept.deptName}</td>
                 <td>{dept.deptdescription}</td>
                 <td>
                   {dept.deptHead ? (
-                    <>
-                      <div className="kpi-360-depart-crud-head-name">
-                        {dept.deptHead.empName}
+                    <div className="kpi-360-depart-crud-head">
+                      {dept.deptHead.empphoto ? (
+                        <img
+                          src={baseUrl+dept.deptHead.empphoto}
+                          alt={dept.deptHead.empName}
+                          className="kpi-360-depart-crud-head-photo"
+                        />
+                      ) : (
+                        <div className="kpi-360-depart-crud-head-placeholder">👤</div>
+                      )}
+                      <div>
+                        <div className="kpi-360-depart-crud-head-name">
+                          {dept.deptHead.empName}
+                        </div>
+                        <div className="kpi-360-depart-crud-head-email">
+                          {dept.deptHead.empemail}
+                        </div>
                       </div>
-                      <div className="kpi-360-depart-crud-head-email">
-                        {dept.deptHead.empemail}
-                      </div>
-                    </>
+                    </div>
                   ) : (
                     <span className="kpi-360-depart-crud-na">N/A</span>
                   )}
                 </td>
+
                 <td>{new Date(dept.deptcreatedOn).toLocaleDateString()}</td>
                 <td>{new Date(dept.deptupdatedOn).toLocaleDateString()}</td>
                 <td className="kpi-360-depart-crud-actions">

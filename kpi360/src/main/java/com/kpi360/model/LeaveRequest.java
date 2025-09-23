@@ -15,9 +15,9 @@ public class LeaveRequest {
     @JoinColumn(name = "kpi_360_emp_id", nullable = false)
     private Employee leavereqemployee;
 
-    @Enumerated(EnumType.STRING)
-    @Column(name = "kpi_360_leave_type", nullable = false)
-    private LeaveType leavereqType;
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "kpi_360_leave_type_id", nullable = false)
+    private LeaveType leaveType;
 
     @Column(name = "kpi_360_start_date", nullable = false)
     private LocalDate leavereqstartDate;
@@ -41,10 +41,9 @@ public class LeaveRequest {
 
     @Column(name = "kpi_360_approved_on")
     private LocalDateTime leavereqapprovedOn;
-
-    public enum LeaveType {
-        ANNUAL, SICK, CASUAL, MATERNITY, PATERNITY
-    }
+    
+    @Column(name = "kpi_360_leavereq_updated_on")
+    private LocalDateTime leaverequpdatedon;
 
     public enum Status {
         PENDING, APPROVED, REJECTED, CANCELLED
@@ -66,14 +65,7 @@ public class LeaveRequest {
 		this.leavereqemployee = leavereqemployee;
 	}
 
-	public LeaveType getLeavereqType() {
-		return leavereqType;
-	}
-
-	public void setLeavereqType(LeaveType leavereqType) {
-		this.leavereqType = leavereqType;
-	}
-
+	
 	public LocalDate getLeavereqstartDate() {
 		return leavereqstartDate;
 	}
@@ -130,22 +122,24 @@ public class LeaveRequest {
 		this.leavereqapprovedOn = leavereqapprovedOn;
 	}
 
-	@Override
-	public String toString() {
-		return "LeaveRequest [leavereqId=" + leavereqId + ", leavereqemployee=" + leavereqemployee + ", leavereqType="
-				+ leavereqType + ", leavereqstartDate=" + leavereqstartDate + ", leavereqendDate=" + leavereqendDate
-				+ ", leavereqstatus=" + leavereqstatus + ", leavereqappliedOn=" + leavereqappliedOn
-				+ ", leavereqapprovedBy=" + leavereqapprovedBy + ", leavereqreason=" + leavereqreason
-				+ ", leavereqapprovedOn=" + leavereqapprovedOn + "]";
+	public LocalDateTime getLeaverequpdatedon() {
+		return leaverequpdatedon;
 	}
 
-	public LeaveRequest(Long leavereqId, Employee leavereqemployee, LeaveType leavereqType, LocalDate leavereqstartDate,
+	public void setLeaverequpdatedon(LocalDateTime leaverequpdatedon) {
+		this.leaverequpdatedon = leaverequpdatedon;
+	}
+
+	
+
+	public LeaveRequest(Long leavereqId, Employee leavereqemployee, LeaveType leaveType, LocalDate leavereqstartDate,
 			LocalDate leavereqendDate, Status leavereqstatus, LocalDateTime leavereqappliedOn,
-			Employee leavereqapprovedBy, String leavereqreason, LocalDateTime leavereqapprovedOn) {
+			Employee leavereqapprovedBy, String leavereqreason, LocalDateTime leavereqapprovedOn,
+			LocalDateTime leaverequpdatedon) {
 		super();
 		this.leavereqId = leavereqId;
 		this.leavereqemployee = leavereqemployee;
-		this.leavereqType = leavereqType;
+		this.leaveType = leaveType;
 		this.leavereqstartDate = leavereqstartDate;
 		this.leavereqendDate = leavereqendDate;
 		this.leavereqstatus = leavereqstatus;
@@ -153,13 +147,35 @@ public class LeaveRequest {
 		this.leavereqapprovedBy = leavereqapprovedBy;
 		this.leavereqreason = leavereqreason;
 		this.leavereqapprovedOn = leavereqapprovedOn;
+		this.leaverequpdatedon = leaverequpdatedon;
+	}
+
+	@Override
+	public String toString() {
+		return "LeaveRequest [leavereqId=" + leavereqId + ", leavereqemployee=" + leavereqemployee + ", leaveType="
+				+ leaveType + ", leavereqstartDate=" + leavereqstartDate + ", leavereqendDate=" + leavereqendDate
+				+ ", leavereqstatus=" + leavereqstatus + ", leavereqappliedOn=" + leavereqappliedOn
+				+ ", leavereqapprovedBy=" + leavereqapprovedBy + ", leavereqreason=" + leavereqreason
+				+ ", leavereqapprovedOn=" + leavereqapprovedOn + ", leaverequpdatedon=" + leaverequpdatedon + "]";
+	}
+
+	public LeaveType getLeaveType() {
+		return leaveType;
+	}
+
+	public void setLeaveType(LeaveType leaveType) {
+		this.leaveType = leaveType;
 	}
 
 	public LeaveRequest() {
 		super();
 		// TODO Auto-generated constructor stub
 	}
+	
+	
     
+	
+	
     
     
     

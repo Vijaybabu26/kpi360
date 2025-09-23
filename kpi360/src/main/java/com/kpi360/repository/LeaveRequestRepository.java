@@ -1,8 +1,8 @@
 package com.kpi360.repository;
 
+import com.kpi360.model.Employee;
 import com.kpi360.model.LeaveRequest;
-import org.springframework.data.domain.Page;
-import org.springframework.data.domain.Pageable;
+import org.springframework.data.jpa.domain.Specification;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.query.Param;
@@ -41,4 +41,9 @@ public interface LeaveRequestRepository extends JpaRepository<LeaveRequest, Long
     
     // Find leave requests by status (e.g., PENDING, APPROVED)
     List<LeaveRequest> findByLeavereqemployee_EmpIdAndLeavereqstatus(Long empId, LeaveRequest.Status status);
+
+	List<LeaveRequest> findAll(Specification<LeaveRequest> spec);
+	List<LeaveRequest> findByLeavereqemployee(Employee employee);
+	List<LeaveRequest> findByLeavereqemployee_empcompany_CompanyIdAndLeavereqstatus(Long companyId, LeaveRequest.Status status);
+
 }

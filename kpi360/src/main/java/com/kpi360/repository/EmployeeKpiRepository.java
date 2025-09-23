@@ -8,6 +8,7 @@ import org.springframework.stereotype.Repository;
 
 import java.time.LocalDate;
 import java.util.List;
+import java.util.Optional;
 
 @Repository
 //public interface EmployeeKpiRepository extends JpaRepository<EmployeeKpi, Long> {
@@ -51,4 +52,6 @@ public interface EmployeeKpiRepository extends JpaRepository<EmployeeKpi, Long> 
 
     // Find KPIs by status
     List<EmployeeKpi> findByEmpkpiemployee_EmpIdAndEmpkpistatus(Long empId, EmployeeKpi.Status status);
+    @Query("SELECT ek FROM EmployeeKpi ek WHERE ek.empkpiId = :empKpiId AND ek.empkpiemployee.empId = :empId")
+    Optional<EmployeeKpi> findByEmpkpiIdAndEmpkpiemployeeEmpId(@Param("empKpiId") Long empKpiId, @Param("empId") Long empId);
 }

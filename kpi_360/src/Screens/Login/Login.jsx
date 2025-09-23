@@ -135,9 +135,9 @@ const Login = () => {
           </div>
 
           <div className="kpi-360-login-options">
-            <label className="kpi-360-login-checkbox">
+            {/* <label className="kpi-360-login-checkbox">
               <input type="checkbox" /> Remember me
-            </label>
+            </label> */}
             <a href="/forgot-password" className="kpi-360-login-forgot">Forgot password?</a>
           </div>
 

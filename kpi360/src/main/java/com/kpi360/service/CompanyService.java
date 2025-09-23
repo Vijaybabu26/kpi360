@@ -31,7 +31,7 @@ import com.kpi360.model.Employee;
 import com.kpi360.model.EmployeeRole;
 import com.kpi360.model.EmployeeRoleId;
 import com.kpi360.model.LeaveBalance;
-import com.kpi360.model.LeaveBalance.LeaveType;
+import com.kpi360.model.LeaveType;
 import com.kpi360.model.Role;
 import com.kpi360.repository.AuditLogRepository;
 import com.kpi360.repository.AuthSessionRepository;
@@ -151,12 +151,12 @@ public class CompanyService {
         emprole.setId(new EmployeeRoleId(employee.getEmpId(), adminRole.getRoleId()));
         emprolerepo.save(emprole);
 
-        // 5. Initialize Leave Balances
-        int currentYear = currentTime.getYear();
-        LeaveBalance annualLeave = new LeaveBalance(null, employee, LeaveType.ANNUAL, 20.0, 20.0, 0.0, currentYear, currentTime);
-        LeaveBalance sickLeave = new LeaveBalance(null, employee, LeaveType.SICK, 10.0, 10.0, 0.0, currentYear, currentTime);
-        LeaveBalance casualLeave = new LeaveBalance(null, employee, LeaveType.CASUAL, 5.0, 5.0, 0.0, currentYear, currentTime);
-        leavebalrepo.saveAll(Arrays.asList(annualLeave, sickLeave, casualLeave));
+////        // 5. Initialize Leave Balances
+//        int currentYear = currentTime.getYear();
+//        LeaveBalance annualLeave = new LeaveBalance(null, employee, LeaveType, 20.0, 20.0, 0.0, currentYear, currentTime);
+//        LeaveBalance sickLeave = new LeaveBalance(null, employee, LeaveType, 10.0, 10.0, 0.0, currentYear, currentTime);
+//        LeaveBalance casualLeave = new LeaveBalance(null, employee, LeaveType, 5.0, 5.0, 0.0, currentYear, currentTime);
+//        leavebalrepo.saveAll(Arrays.asList(annualLeave, sickLeave, casualLeave));
 
         // 6. Dynamic Departments
         String[][] defaultDepartments = {

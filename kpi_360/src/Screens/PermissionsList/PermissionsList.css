@@ -1,0 +1,163 @@
+/* Reuses styles from EmployeeList.css with updated class names */
+.kpi-360-permissionlist-crud-container {
+  font-family: "Segoe UI", Roboto, sans-serif;
+  padding: 20px;
+  background: #f9fafb;
+  min-height: 100vh;
+  color: #333;
+}
+.kpi-360-permissionlist-crud-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.kpi-360-permissionlist-crud-title {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #222;
+}
+.kpi-360-permissionlist-crud-create-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: background 0.2s ease;
+}
+.kpi-360-permissionlist-crud-create-btn:hover {
+  background: #1d4ed8;
+}
+.kpi-360-permissionlist-crud-controls {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+.kpi-360-permissionlist-crud-search {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  flex: 1;
+}
+.kpi-360-permissionlist-crud-table-wrapper {
+  overflow-x: auto;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+.kpi-360-permissionlist-crud-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 800px;
+}
+.kpi-360-permissionlist-crud-table th,
+.kpi-360-permissionlist-crud-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+  font-size: 0.9rem;
+}
+.kpi-360-permissionlist-crud-table th {
+  background: #f3f4f6;
+  font-weight: 600;
+  color: #444;
+}
+.kpi-360-permissionlist-crud-table tbody tr:hover {
+  background: #f9fafc;
+}
+.kpi-360-permissionlist-crud-actions button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  margin-right: 6px;
+  font-size: 1.1rem;
+  transition: transform 0.2s;
+}
+.kpi-360-permissionlist-crud-actions button:hover {
+  transform: scale(1.15);
+}
+.kpi-360-permissionlist-crud-form-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+}
+.kpi-360-permissionlist-crud-form-box {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 500px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+.kpi-360-permissionlist-crud-form-box h2 {
+  margin-bottom: 16px;
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+.kpi-360-permissionlist-crud-field {
+  margin-bottom: 14px;
+  display: flex;
+  flex-direction: column;
+}
+.kpi-360-permissionlist-crud-field label {
+  font-size: 0.85rem;
+  margin-bottom: 6px;
+  color: #444;
+}
+.kpi-360-permissionlist-crud-field input,
+.kpi-360-permissionlist-crud-field select,
+.kpi-360-permissionlist-crud-field textarea {
+  padding: 8px 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+.kpi-360-permissionlist-crud-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 20px;
+}
+.kpi-360-permissionlist-crud-cancel-btn {
+  background: #e5e7eb;
+  color: #111;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.kpi-360-permissionlist-crud-cancel-btn:hover {
+  background: #d1d5db;
+}
+.kpi-360-permissionlist-crud-save-btn {
+  background: #2563eb;
+  color: white;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.kpi-360-permissionlist-crud-save-btn:hover {
+  background: #1d4ed8;
+}
+.kpi-360-permissionlist-crud-loading,
+.kpi-360-permissionlist-crud-error {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 1rem;
+}
+.kpi-360-permissionlist-crud-error {
+  color: #b91c1c;
+}

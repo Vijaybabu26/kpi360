@@ -1,0 +1,93 @@
+.kpi-360-roledetail-container {
+  font-family: "Segoe UI", Roboto, sans-serif;
+  padding: 20px;
+  background: #f9fafb;
+  min-height: 100vh;
+  color: #333;
+}
+.kpi-360-roledetail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.kpi-360-roledetail-title {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #222;
+}
+.kpi-360-roledetail-save-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: background 0.2s ease;
+}
+.kpi-360-roledetail-save-btn:hover {
+  background: #1d4ed8;
+}
+.kpi-360-roledetail-description {
+  margin-bottom: 20px;
+  color: #666;
+  font-size: 0.9rem;
+}
+.kpi-360-roledetail-permissions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+.kpi-360-roledetail-category-box {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+.kpi-360-roledetail-category-box h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: #2563eb;
+  font-size: 1.1rem;
+  border-bottom: 2px solid #eef2ff;
+  padding-bottom: 8px;
+}
+.kpi-360-roledetail-permission-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.kpi-360-roledetail-permission-list li {
+  margin-bottom: 10px;
+  border-bottom: 1px dashed #eee;
+  padding-bottom: 10px;
+}
+.kpi-360-roledetail-permission-list li:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+.kpi-360-roledetail-permission-list label {
+  display: flex;
+  align-items: center;
+  font-weight: 500;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+.kpi-360-roledetail-permission-list input[type="checkbox"] {
+  margin-right: 10px;
+}
+.kpi-360-roledetail-permission-description {
+  font-size: 0.8rem;
+  color: #777;
+  margin-top: 4px;
+  margin-left: 30px; 
+}
+.kpi-360-roledetail-loading,
+.kpi-360-roledetail-error {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 1rem;
+  color: #b91c1c;
+}

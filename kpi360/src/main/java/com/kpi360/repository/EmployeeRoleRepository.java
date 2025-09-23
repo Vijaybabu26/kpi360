@@ -22,4 +22,12 @@ public interface EmployeeRoleRepository extends JpaRepository<EmployeeRole, Empl
 
     List<EmployeeRole> findByRoleassignedOn(LocalDateTime assignedOn);
     List<EmployeeRole> findByRoleassignedOnBetween(LocalDateTime start, LocalDateTime end);
+//	Optional<EmployeeRole> findByroleemployeeAndrole(Long empId, Long roleId);
+ // By full objects
+//    Optional<EmployeeRole> findByRoleemployeeAndRole(Employee employee, Role role);
+//    boolean existsByRoleemployeeAndRole(Employee employee, Role role);
+
+    // By IDs (using nested property navigation)
+    Optional<EmployeeRole> findByRoleemployee_EmpIdAndRole_RoleId(Long empId, Long roleId);
+
 }

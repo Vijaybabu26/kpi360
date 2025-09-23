@@ -41,7 +41,7 @@ public class Notification {
     private Long kpi_360_relatedEntityId;
 
     public enum NotifType {
-        KPI_UPDATE, LEAVE_APPROVAL, PERFORMANCE_REVIEW, SYSTEM_ALERT
+        KPI_UPDATE, LEAVE_APPROVAL, PERFORMANCE_REVIEW, SYSTEM_ALERT, GENERAL
     }
 
     public enum Priority {
